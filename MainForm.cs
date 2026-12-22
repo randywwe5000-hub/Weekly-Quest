@@ -1,3 +1,4 @@
+using System.Text.Json;
 partial class MainForm : Form {
   static readonly Color Ink = Theme.Slate, Purple = Theme.Purple, Green = Theme.Green, Gold = Theme.Gold, Bg = Theme.Bg;
   readonly string file = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "WeeklyQuest", "data.json");
